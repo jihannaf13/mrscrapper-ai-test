@@ -1,0 +1,602 @@
+Digital Beef Ranch Search Results
+Search Location: United States - Kansas
+Herd Prefix: 
+Member ID: 
+Name: 
+City: 
+Results: 66 records
+
+Record 1:
+  Type: AA
+  Member_ID: 24-03715
+  Prefix: 
+  Member_Name: ALAN LANGILL
+  DBA: 
+  City: SENECA
+  State: KS
+
+Record 2:
+  Type: AA
+  Member_ID: 17-03891
+  Prefix: 
+  Member_Name: BLANKA CATTLE COMPANY
+  DBA: SHAKOTA BLANKA
+  City: SAINT FRANCIS
+  State: KS
+
+Record 3:
+  Type: AA
+  Member_ID: 17-32434
+  Prefix: 
+  Member_Name: BROKEN WINDMILL FARMS
+  DBA: QUENTIN & JANET BEAR
+  City: BREWSTER
+  State: KS
+
+Record 4:
+  Type: AA
+  Member_ID: 17-03974
+  Prefix: 
+  Member_Name: CALEIGH IWANSKI
+  DBA: 
+  City: STOCKTON
+  State: KS
+
+Record 5:
+  Type: AA
+  Member_ID: 17-2271
+  Prefix: CC'S
+  Member_Name: CARL & CHERYL BURTON
+  DBA: 
+  City: BAXTER SPRINGS
+  State: KS
+
+Record 6:
+  Type: AA
+  Member_ID: 17-18604
+  Prefix: 
+  Member_Name: CARTER FAMILY SHORTHORNS
+  DBA: CHAD CARTER
+  City: Sedan
+  State: KS
+
+Record 7:
+  Type: AA
+  Member_ID: 17-03832
+  Prefix: CL
+  Member_Name: CONINE LIVESTOCK
+  DBA: KELLY AND ZACH CONINE
+  City: SCOTT CITY
+  State: KS
+
+Record 8:
+  Type: AA
+  Member_ID: 17-0324
+  Prefix: 
+  Member_Name: CRAIG E. HOYT
+  DBA: 
+  City: BREWSTER
+  State: KS
+
+Record 9:
+  Type: AA
+  Member_ID: 37-05789
+  Prefix: 
+  Member_Name: CROWLEY CATTLE CO
+  DBA: GREG CROWLEY
+  City: ANTHONY
+  State: KS
+
+Record 10:
+  Type: AA
+  Member_ID: 17-0203
+  Prefix: 
+  Member_Name: DEER TRAIL RANCH
+  DBA: BECKY BACON
+  City: POWHATTAN
+  State: KS
+
+Record 11:
+  Type: AA
+  Member_ID: 17-0915
+  Prefix: 
+  Member_Name: DITMARS FAMILY FARM
+  DBA: MARK DITMARS
+  City: WASHINGTON
+  State: KS
+
+Record 12:
+  Type: AA
+  Member_ID: 17-1230
+  Prefix: DTR
+  Member_Name: DTR CATTLE COMPANY
+  DBA: NANCY GRATHWOHL HETER
+  City: RAYMOND
+  State: KS
+
+Record 13:
+  Type: AA
+  Member_ID: 17-26312
+  Prefix: 
+  Member_Name: ELSWORTH CATTLE
+  DBA: DUSTIE ELSWORTH
+  City: ERIE
+  State: KS
+
+Record 14:
+  Type: AA
+  Member_ID: 17-3564
+  Prefix: 
+  Member_Name: FAYE SMITH
+  DBA: 
+  City: WALTON
+  State: KS
+
+Record 15:
+  Type: AA
+  Member_ID: 17-0690
+  Prefix: 
+  Member_Name: FIESER'S POLLED SHORTHORNS
+  DBA: DEAN E FIESER
+  City: PLAINS
+  State: KS
+
+Record 16:
+  Type: AA
+  Member_ID: 17-1554
+  Prefix: FCC
+  Member_Name: FISCHER CATTLE COMPANY
+  DBA: GREGG & LEANN FISCHER
+  City: GREAT BEND
+  State: KS
+
+Record 17:
+  Type: AA
+  Member_ID: 17-04209
+  Prefix: GS
+  Member_Name: GAGE SKELTON
+  DBA: 
+  City: GARFIELD
+  State: KS
+
+Record 18:
+  Type: AA
+  Member_ID: 17-2830
+  Prefix: 
+  Member_Name: GARTEN CATTLE CO
+  DBA: GARTEN SCOTT
+  City: ABILENE
+  State: KS
+
+Record 19:
+  Type: AA
+  Member_ID: 17-1922
+  Prefix: G-C-C
+  Member_Name: GRATHWOHL CATTLE CO
+  DBA: ANDY GRATHWOHL
+  City: HIAWATHA
+  State: KS
+
+Record 20:
+  Type: AA
+  Member_ID: 17-0542
+  Prefix: 
+  Member_Name: GREGORY FRANKEN
+  DBA: FRANKEN
+  City: AUGUSTA
+  State: KS
+
+Record 21:
+  Type: AA
+  Member_ID: 17-18445
+  Prefix: 
+  Member_Name: HARZMAN FARMS
+  DBA: BRENT HARZMAN
+  City: DOWNS
+  State: KS
+
+Record 22:
+  Type: AA
+  Member_ID: 17-0568
+  Prefix: 
+  Member_Name: HUB'S SHORTHORNS
+  DBA: STEPHEN WASHBURN
+  City: NORTON
+  State: KS
+
+Record 23:
+  Type: AA
+  Member_ID: 17-03675
+  Prefix: S/N
+  Member_Name: JACOB NIKKEL
+  DBA: 
+  City: MCPHERSON
+  State: KS
+
+Record 24:
+  Type: AA
+  Member_ID: 37-20964
+  Prefix: 
+  Member_Name: JENTRI REAMY
+  DBA: 
+  City: Manhattan
+  State: KS
+
+Record 25:
+  Type: AA
+  Member_ID: 17-2048
+  Prefix: 
+  Member_Name: JERRY GERSTNER
+  DBA: 
+  City: FRANKFORT
+  State: KS
+
+Record 26:
+  Type: AA
+  Member_ID: 17-26621
+  Prefix: 
+  Member_Name: JESSICA SHELTON
+  DBA: 
+  City: STERLING
+  State: KS
+
+Record 27:
+  Type: AA
+  Member_ID: 17-28540
+  Prefix: 
+  Member_Name: JUSTIN HARD
+  DBA: 
+  City: STERLING
+  State: KS
+
+Record 28:
+  Type: AA
+  Member_ID: 17-3413
+  Prefix: 
+  Member_Name: KDH SHORTHORN
+  DBA: KARL HOBBS
+  City: BELOIT
+  State: KS
+
+Record 29:
+  Type: AA
+  Member_ID: 17-0231
+  Prefix: 
+  Member_Name: KEVIN J. GIBLER
+  DBA: 
+  City: BALDWIN CITY
+  State: KS
+
+Record 30:
+  Type: AA
+  Member_ID: 17-14747
+  Prefix: 
+  Member_Name: LAGALLE FARMS
+  DBA: LEON LAGALLE
+  City: COLONY
+  State: KS
+
+Record 31:
+  Type: AA
+  Member_ID: 17-18926
+  Prefix: 
+  Member_Name: LANCE OHNMACHT
+  DBA: 
+  City: STERLING
+  State: KS
+
+Record 32:
+  Type: AA
+  Member_ID: 17-03763
+  Prefix: 
+  Member_Name: L H SHOWCATTLE
+  DBA: ANTHONY HILL AND SARAH LAMARRA
+  City: AMERICUS
+  State: KS
+
+Record 33:
+  Type: AA
+  Member_ID: 17-03883
+  Prefix: LCCR
+  Member_Name: LIBERTY CREEK RANCH
+  DBA: RYANNE BRYAN
+  City: RANDOLPH
+  State: KS
+
+Record 34:
+  Type: AA
+  Member_ID: 17-0477
+  Prefix: LMS
+  Member_Name: LOUIS MANN & SONS
+  DBA: MANN LOUIS
+  City: EUREKA
+  State: KS
+
+Record 35:
+  Type: AA
+  Member_ID: 17-0337
+  Prefix: ASH VALLEY
+  Member_Name: LOVING POLLED SHORTHORNS
+  DBA: MARTY LOVING
+  City: PAWNEE ROCK
+  State: KS
+
+Record 36:
+  Type: AA
+  Member_ID: 17-3341
+  Prefix: 
+  Member_Name: M BAR SHORTHORNS
+  DBA: TROY SMITH
+  City: WALTON
+  State: KS
+
+Record 37:
+  Type: AA
+  Member_ID: 17-2512
+  Prefix: 
+  Member_Name: MID-CONTINENT FARMS
+  DBA: GREGG STEWART
+  City: WASHINGTON
+  State: KS
+
+Record 38:
+  Type: AA
+  Member_ID: 17-03695
+  Prefix: 
+  Member_Name: MILLER CATTLE
+  DBA: KATIE SINCLAIR
+  City: GRENOLA
+  State: KS
+
+Record 39:
+  Type: AA
+  Member_ID: 17-34847
+  Prefix: 
+  Member_Name: MY DAD'S BEEF LLC
+  DBA: MERL MILES
+  City: MERIDEN
+  State: KS
+
+Record 40:
+  Type: AA
+  Member_ID: 17-2447
+  Prefix: 
+  Member_Name: NICK & KRISTIN MIZNER
+  DBA: 
+  City: ESBON
+  State: KS
+
+Record 41:
+  Type: AA
+  Member_ID: 23-2565
+  Prefix: 
+  Member_Name: PAULA GAMERL
+  DBA: 
+  City: POMONA
+  State: KS
+
+Record 42:
+  Type: AA
+  Member_ID: 17-1886
+  Prefix: PVSF
+  Member_Name: PRAIRIE VIEW SHORTHORN FARM
+  DBA: MOSTELLER ROSS & FAMILY
+  City: SENECA
+  State: KS
+
+Record 43:
+  Type: AA
+  Member_ID: 17-12189
+  Prefix: 
+  Member_Name: REEVES FAMILY FARM
+  DBA: RANDAL REEVES
+  City: VALLEY FALLS
+  State: KS
+
+Record 44:
+  Type: AA
+  Member_ID: 17-2890
+  Prefix: 
+  Member_Name: REISS LIVESTOCK
+  DBA: VAL & DONNA REISS
+  City: WESKAN
+  State: KS
+
+Record 45:
+  Type: AA
+  Member_ID: 17-27319
+  Prefix: 
+  Member_Name: RICHARD GRANDON
+  DBA: 
+  City: PAOLA
+  State: KS
+
+Record 46:
+  Type: AA
+  Member_ID: 17-3161
+  Prefix: 
+  Member_Name: RICK BLUSH
+  DBA: 
+  City: TOPEKA
+  State: KS
+
+Record 47:
+  Type: AA
+  Member_ID: 17-03654
+  Prefix: 
+  Member_Name: ROCKIN L RANCH
+  DBA: BILL D LEGLEITER
+  City: LIEBENTHAL
+  State: KS
+
+Record 48:
+  Type: AA
+  Member_ID: 17-2212
+  Prefix: 
+  Member_Name: ROUX SHORTHORNS
+  DBA: NORMAN AND DWAYNE ROUX
+  City: MOUNDRIDGE
+  State: KS
+
+Record 49:
+  Type: AA
+  Member_ID: 17-3385
+  Prefix: 
+  Member_Name: SAMANTHA DUTTON
+  DBA: 
+  City: MACKSVILLE
+  State: KS
+
+Record 50:
+  Type: AA
+  Member_ID: 17-1473
+  Prefix: ASH VALLEY
+  Member_Name: SCOTT LOVING
+  DBA: 
+  City: PAWNEE ROCK
+  State: KS
+
+Record 51:
+  Type: AA
+  Member_ID: 17-26801
+  Prefix: SEEHAFERJD
+  Member_Name: SEEHAFER FARMS
+  DBA: JASON SEEHAFER
+  City: HUNTER
+  State: KS
+
+Record 52:
+  Type: AA
+  Member_ID: 17-2776
+  Prefix: 
+  Member_Name: SEK GENETICS
+  DBA: 
+  City: GALESBURG
+  State: KS
+
+Record 53:
+  Type: AA
+  Member_ID: 17-03735
+  Prefix: SS
+  Member_Name: SHAPLAND SHORTHORNS
+  DBA: 
+  City: DIGHTON
+  State: KS
+
+Record 54:
+  Type: AA
+  Member_ID: 17-2800
+  Prefix: 
+  Member_Name: SHIRLEY'S SHORTHORNS/SP&RB
+  DBA: S PEARSON & RON BUSSE
+  City: EDSON
+  State: KS
+
+Record 55:
+  Type: AA
+  Member_ID: 17-3518
+  Prefix: 
+  Member_Name: STEPPING STONE RANCH
+  DBA: RON BUSSE
+  City: EDSON
+  State: KS
+
+Record 56:
+  Type: AA
+  Member_ID: 17-31883
+  Prefix: 
+  Member_Name: SULI SHORTHORN
+  DBA: BRODY BUZZARD
+  City: MINNEAPOLIS
+  State: KS
+
+Record 57:
+  Type: AA
+  Member_ID: 17-3617
+  Prefix: 
+  Member_Name: TARRA EIDSON
+  DBA: 
+  City: STERLING
+  State: KS
+
+Record 58:
+  Type: AA
+  Member_ID: 17-03967
+  Prefix: 
+  Member_Name: TAYLOR GOERING
+  DBA: 
+  City: MCPHERSON
+  State: KS
+
+Record 59:
+  Type: AA
+  Member_ID: 17-2696
+  Prefix: TJ'S
+  Member_Name: TJ LAND & CATTLE COMPANY
+  DBA: TODD OR JANELL HARMAN
+  City: INMAN
+  State: KS
+
+Record 60:
+  Type: AA
+  Member_ID: 17-23786
+  Prefix: 
+  Member_Name: TRI-B CUSTOM LIVESTOCK, LLC
+  DBA: ANNETTE MARSH
+  City: BLUFF CITY
+  State: KS
+
+Record 61:
+  Type: AA
+  Member_ID: 17-28611
+  Prefix: 
+  Member_Name: TYREL SMITH
+  DBA: 
+  City: GOODLAND
+  State: KS
+
+Record 62:
+  Type: AA
+  Member_ID: 17-1410
+  Prefix: 
+  Member_Name: VAUGHT'S GOLDEN EDGE
+  DBA: ERIC VAUGHT
+  City: MC LOUTH
+  State: KS
+
+Record 63:
+  Type: AA
+  Member_ID: 17-2796
+  Prefix: 
+  Member_Name: WESLEY D. STONE
+  DBA: 
+  City: IOLA
+  State: KS
+
+Record 64:
+  Type: AA
+  Member_ID: 17-12002
+  Prefix: WF
+  Member_Name: WHEARTY FARMS
+  DBA: JENNIFER WHEARTY
+  City: RANDOLPH
+  State: KS
+
+Record 65:
+  Type: AA
+  Member_ID: 17-1793
+  Prefix: 
+  Member_Name: W.T. DUNAGAN
+  DBA: 
+  City: MAPLE HILL
+  State: KS
+
+Record 66:
+  Type: AA
+  Member_ID: 17-12965
+  Prefix: ZS
+  Member_Name: ZUMBRUNN SHORTHORNS
+  DBA: 
+  City: CHAPMAN
+  State: KS
+

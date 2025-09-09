@@ -1,0 +1,22 @@
+AMGR Search Results
+State: Kansas
+Member: Dwight Elmore
+Breed: American Red
+Results: 2 records
+
+Record 1:
+  Action: 
+  State: KS
+  Name: Dwight Elmore
+  Farm: 3TAC Ranch Genetics  - 3TR
+  Phone: (620)  899-0770
+  Website: 
+
+Record 2:
+  Action: 
+  State: KS
+  Name: Dwight Elmore
+  Farm: Rancho de Lori - ZZZ
+  Phone: (620)  899-0770
+  Website: 
+

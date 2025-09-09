@@ -1,0 +1,97 @@
+{
+  "summary": {
+    "total_tests": 8,
+    "passed": 6,
+    "failed": 2,
+    "success_rate": 75.0,
+    "average_execution_time": 1.0970478355884552,
+    "functional_tests": 6,
+    "error_handling_tests": 2
+  },
+  "detailed_results": [
+    {
+      "test_name": "basic_amgr_search",
+      "status": "PASS",
+      "execution_time": 1.1133043766021729,
+      "validation_scores": {
+        "confidence_score": 0.6,
+        "completeness_score": 0.0,
+        "quality_score": 0.0
+      },
+      "error_message": null,
+      "test_category": "functional"
+    },
+    {
+      "test_name": "digitalbeef_location_search",
+      "status": "PASS",
+      "execution_time": 1.3134617805480957,
+      "validation_scores": {
+        "confidence_score": 0.7,
+        "completeness_score": 0.0,
+        "quality_score": 0.0
+      },
+      "error_message": null,
+      "test_category": "functional"
+    },
+    {
+      "test_name": "scraper_switching",
+      "status": "PASS",
+      "execution_time": 0.9455146789550781,
+      "validation_scores": {
+        "confidence_score": 0.6,
+        "completeness_score": 0.0,
+        "quality_score": 0.0
+      },
+      "error_message": null,
+      "test_category": "functional"
+    },
+    {
+      "test_name": "ambiguous_command_handling",
+      "status": "FAIL",
+      "execution_time": 1.1428358554840088,
+      "validation_scores": null,
+      "error_message": null,
+      "test_category": "functional"
+    },
+    {
+      "test_name": "complex_multi_parameter_search",
+      "status": "PASS",
+      "execution_time": 1.0592684745788574,
+      "validation_scores": {
+        "confidence_score": 0.6,
+        "completeness_score": 0.0,
+        "quality_score": 0.0
+      },
+      "error_message": null,
+      "test_category": "functional"
+    },
+    {
+      "test_name": "wrong_location_handling",
+      "status": "PASS",
+      "execution_time": 1.2693350315093994,
+      "validation_scores": null,
+      "error_message": null,
+      "test_category": "error_handling"
+    },
+    {
+      "test_name": "wrong_state_location_combination",
+      "status": "FAIL",
+      "execution_time": 0.844717264175415,
+      "validation_scores": null,
+      "error_message": null,
+      "test_category": "error_handling"
+    },
+    {
+      "test_name": "non_us_location_handling",
+      "status": "PASS",
+      "execution_time": 1.0879452228546143,
+      "validation_scores": null,
+      "error_message": null,
+      "test_category": "functional"
+    }
+  ],
+  "recommendations": [
+    "Consider improving AI command interpretation for 2 failed test(s)",
+    "Improve error handling for invalid locations and geographical mismatches"
+  ]
+}
